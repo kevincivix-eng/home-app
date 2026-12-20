@@ -166,7 +166,9 @@ function NeededRow({ item, onOpen, onPhoto }: { item: ShoppingItem; onOpen: () =
         </div>
         {item.note && <div className="cell-sub">{item.note}</div>}
       </button>
-      {!item.in_cart && (
+      {item.in_cart ? (
+        <button className="remove-btn readd-btn" aria-label={`החזר "${item.name}" לרשימת הקנייה`} onClick={() => toggleCart(item)}><PlusIcon /></button>
+      ) : (
         <button className="remove-btn" aria-label={`הסר "${item.name}" מהרשימה`} onClick={() => setNeeded(item, false)}><MinusIcon /></button>
       )}
     </div>

@@ -412,6 +412,7 @@ input[dir="ltr"]:placeholder-shown { direction: rtl; }
 .qty { color: var(--text-2); font-weight: 600; font-variant-numeric: tabular-nums; }
 .remove-btn { width: 28px; height: 28px; border-radius: 14px; display: grid; place-items: center; color: var(--text-3); background: var(--fill); flex: none; }
 .remove-btn svg { width: 14px; height: 14px; }
+.readd-btn { color: var(--tint); }
 .finish-btn { margin-top: 14px; }
 .catalog { display: flex; flex-wrap: wrap; gap: 8px; }
 .catalog-chip {
